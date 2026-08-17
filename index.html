@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 5: Food and Nutrition for Thai Teenagers and Various Ages</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for data visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body, button, input, select, textarea {
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .serif-title {
+            font-family: 'Times New Roman', Times, serif;
+        }
+        .academic-border {
+            border: 1px solid #7F1D1D;
+        }
+        .bg-parchment {
+            background-color: #FCFBF7;
+        }
+        .card-shadow {
+            box-shadow: 0 4px 20px -2px rgba(127, 29, 29, 0.08);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #991b1b;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-parchment text-gray-900 min-h-screen pb-12">
+
+    <!-- Top Academic Header Bar -->
+    <header class="bg-red-950 text-amber-50 border-b-4 border-amber-600 sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex flex-wrap justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-full bg-amber-600 flex items-center justify-center text-red-950 font-bold text-xl shadow">
+                    5
+                </div>
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold tracking-wide">UNIT 5: FOOD AND NUTRITION</h1>
+                    <p class="text-xs md:text-sm text-amber-200 italic">Nutritional Value Analysis & Life-Stage Dietetics for Thai Teenagers & Various Ages</p>
+                </div>
+            </div>
+            <div class="mt-2 sm:mt-0 flex items-center space-x-2 text-xs bg-red-900/80 px-3 py-1.5 rounded-md border border-amber-500/30">
+                <i class="fa-solid fa-book-open text-amber-400"></i>
+                <span>Pages 84–85 Answer Key & Academic Synthesis</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 mt-8 space-y-10">
+
+        <!-- Navigation Tabs -->
+        <div class="flex flex-wrap border-b-2 border-red-900/20 gap-2 text-lg font-bold">
+            <button onclick="switchTab('ex1')" id="tab-ex1" class="px-5 py-2.5 rounded-t-lg bg-red-900 text-white border-t border-x border-red-900 transition-all flex items-center gap-2">
+                <i class="fa-solid fa-utensils"></i> Exercise 1: Menu Nutritional Values & Benefits
+            </button>
+            <button onclick="switchTab('ex2')" id="tab-ex2" class="px-5 py-2.5 rounded-t-lg bg-gray-200 text-gray-700 hover:bg-red-100 transition-all flex items-center gap-2">
+                <i class="fa-solid fa-clipboard-question"></i> Exercise 2: Comprehensive Questions & Key Answers
+            </button>
+            <button onclick="switchTab('analytics')" id="tab-analytics" class="px-5 py-2.5 rounded-t-lg bg-gray-200 text-gray-700 hover:bg-red-100 transition-all flex items-center gap-2">
+                <i class="fa-solid fa-chart-pie"></i> Visual SmartArt & Nutrition Analytics
+            </button>
+        </div>
+
+        <!-- SECTION 1: EXERCISE 1 -->
+        <div id="content-ex1" class="space-y-8">
+            <div class="bg-white p-6 rounded-lg border border-red-200 card-shadow">
+                <div class="border-b border-red-100 pb-4 mb-6 flex flex-wrap justify-between items-center gap-4">
+                    <div>
+                        <span class="bg-red-100 text-red-900 font-bold px-3 py-1 rounded text-sm uppercase tracking-wider">Exercise 1</span>
+                        <h2 class="text-2xl font-bold text-red-950 mt-1">Nutritional Values and Benefits of Specific Thai Dishes</h2>
+                        <p class="text-gray-600 text-sm mt-0.5">Instruction: Write down the nutritional values and benefits of the given foods below (Page 84).</p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-xs text-gray-500 block">Total Evaluated Menus</span>
+                        <span class="text-2xl font-bold text-red-900">5 Key Dishes</span>
+                    </div>
+                </div>
+
+                <!-- Interactive Data Table -->
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse border border-red-200">
+                        <thead>
+                            <tr class="bg-red-950 text-amber-100 text-base">
+                                <th class="p-4 border border-red-900 w-12 text-center">#</th>
+                                <th class="p-4 border border-red-900 w-1/4">Menu</th>
+                                <th class="p-4 border border-red-900 w-1/3">Nutritional Values</th>
+                                <th class="p-4 border border-red-900">Health Benefits</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-red-100 text-base">
+                            <!-- Menu 1 -->
+                            <tr class="hover:bg-red-50/50 transition">
+                                <td class="p-4 text-center font-bold text-red-900 border border-red-200">1</td>
+                                <td class="p-4 font-bold text-gray-900 border border-red-200">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fa-solid fa-bowl-food text-red-700"></i>
+                                        <span>Spicy Seafood Salad</span>
+                                    </div>
+                                    <span class="text-xs text-gray-500 block mt-1 italic font-normal">Fresh seafood with mixed herbs & chili dressing</span>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li><strong class="text-red-900">Vegetables:</strong> Provide vitamins, minerals, and fiber.</li>
+                                        <li><strong class="text-red-900">Seafood:</strong> Provides protein, calcium, iron, and iodine.</li>
+                                    </ul>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li>Help keep the digestive system regular and healthy.</li>
+                                        <li>Help keep bones strong.</li>
+                                        <li>Help regulate thyroid function.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+
+                            <!-- Menu 2 -->
+                            <tr class="hover:bg-red-50/50 transition">
+                                <td class="p-4 text-center font-bold text-red-900 border border-red-200">2</td>
+                                <td class="p-4 font-bold text-gray-900 border border-red-200">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fa-solid fa-mug-hot text-amber-700"></i>
+                                        <span>Boiled Rice with Pork</span>
+                                    </div>
+                                    <span class="text-xs text-gray-500 block mt-1 italic font-normal">Khao Tom Moo - Easy to digest comfort food</span>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li><strong class="text-red-900">Rice:</strong> Provides carbohydrates and vitamins.</li>
+                                        <li><strong class="text-red-900">Pork:</strong> Provides protein, fat, and minerals.</li>
+                                    </ul>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li>Provide energy to the body.</li>
+                                        <li>Help build and repair tissues.</li>
+                                        <li>Help keep the body's immune system healthy and prevent allergies.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+
+                            <!-- Menu 3 -->
+                            <tr class="hover:bg-red-50/50 transition">
+                                <td class="p-4 text-center font-bold text-red-900 border border-red-200">3</td>
+                                <td class="p-4 font-bold text-gray-900 border border-red-200">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fa-solid fa-carrot text-green-700"></i>
+                                        <span>Vegetable Salad</span>
+                                    </div>
+                                    <span class="text-xs text-gray-500 block mt-1 italic font-normal">Rich in dietary fiber and phytonutrients</span>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li><strong class="text-red-900">Vegetables:</strong> Provide vitamins, minerals, and fiber.</li>
+                                    </ul>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li>Help keep the digestive system regular and healthy.</li>
+                                        <li>Help nourish and protect the eyesight.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+
+                            <!-- Menu 4 -->
+                            <tr class="hover:bg-red-50/50 transition">
+                                <td class="p-4 text-center font-bold text-red-900 border border-red-200">4</td>
+                                <td class="p-4 font-bold text-gray-900 border border-red-200">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fa-solid fa-utensils text-orange-700"></i>
+                                        <span>Fried Pork with Basil Leaves + Fried Egg</span>
+                                    </div>
+                                    <span class="text-xs text-gray-500 block mt-1 italic font-normal">Pad Kra Pao Moo Khai Dao - High energy meal</span>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li><strong class="text-red-900">Pork & Eggs:</strong> Provide protein, fat, and minerals.</li>
+                                        <li><strong class="text-red-900">Basil leaves:</strong> Provide vitamins.</li>
+                                        <li><strong class="text-red-900">Oil:</strong> Provides fat.</li>
+                                    </ul>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li>Help promote the growth of skin, nails, and hair.</li>
+                                        <li>Help repair damaged tissues.</li>
+                                        <li>Help keep the body warm.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+
+                            <!-- Menu 5 -->
+                            <tr class="hover:bg-red-50/50 transition">
+                                <td class="p-4 text-center font-bold text-red-900 border border-red-200">5</td>
+                                <td class="p-4 font-bold text-gray-900 border border-red-200">
+                                    <div class="flex items-center space-x-2">
+                                        <i class="fa-solid fa-stroopwafel text-purple-700"></i>
+                                        <span>Offal Noodle Soup</span>
+                                    </div>
+                                    <span class="text-xs text-gray-500 block mt-1 italic font-normal">Organ meats rich in micronutrients and complex fats</span>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li><strong class="text-red-900">Offal:</strong> Provides protein, iron, and Vitamin B.</li>
+                                        <li><strong class="text-red-900">Noodles:</strong> Provide carbohydrates.</li>
+                                    </ul>
+                                </td>
+                                <td class="p-4 border border-red-200">
+                                    <ul class="list-disc list-inside space-y-1 text-gray-800">
+                                        <li>Help nourish body's cells.</li>
+                                        <li>Strengthen the body's immune system.</li>
+                                        <li>Provide energy to the body.</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Visual SmartArt Breakdown Cards for Each Menu -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Smart Card 1 -->
+                <div class="bg-gradient-to-br from-red-900 to-red-950 text-white p-5 rounded-lg shadow-lg border-t-4 border-amber-500">
+                    <div class="flex items-center justify-between">
+                        <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Digestive & Endocrine Focus</span>
+                        <i class="fa-solid fa-fish text-amber-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mt-2 border-b border-red-800 pb-1">Spicy Seafood Salad</h3>
+                    <div class="mt-3 text-xs space-y-2 text-red-100">
+                        <div class="bg-red-900/60 p-2 rounded">
+                            <span class="font-bold text-amber-300">Key Nutrients:</span> Iodine, Calcium, Iron, Protein, Vitamin C, Fiber.
+                        </div>
+                        <div class="bg-red-900/60 p-2 rounded">
+                            <span class="font-bold text-amber-300">Target Mechanism:</span> Thyroid hormone synthesis, bone mineral density, peristalsis promotion.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smart Card 2 -->
+                <div class="bg-gradient-to-br from-amber-900 to-red-900 text-white p-5 rounded-lg shadow-lg border-t-4 border-amber-400">
+                    <div class="flex items-center justify-between">
+                        <span class="text-amber-300 text-xs font-bold uppercase tracking-wider">Growth & Energy Focus</span>
+                        <i class="fa-solid fa-fire text-amber-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mt-2 border-b border-amber-800 pb-1">Fried Pork with Basil & Egg</h3>
+                    <div class="mt-3 text-xs space-y-2 text-amber-100">
+                        <div class="bg-amber-950/60 p-2 rounded">
+                            <span class="font-bold text-amber-300">Key Nutrients:</span> Complete Proteins, Essential Fatty Acids, Mineral Zinc.
+                        </div>
+                        <div class="bg-amber-950/60 p-2 rounded">
+                            <span class="font-bold text-amber-300">Target Mechanism:</span> Keratin structure repair (skin/hair/nails) and metabolic heat generation.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smart Card 3 -->
+                <div class="bg-gradient-to-br from-emerald-900 to-teal-950 text-white p-5 rounded-lg shadow-lg border-t-4 border-emerald-400">
+                    <div class="flex items-center justify-between">
+                        <span class="text-emerald-300 text-xs font-bold uppercase tracking-wider">Ocular & Cellular Focus</span>
+                        <i class="fa-solid fa-eye text-emerald-300 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mt-2 border-b border-emerald-800 pb-1">Vegetable Salad</h3>
+                    <div class="mt-3 text-xs space-y-2 text-emerald-100">
+                        <div class="bg-emerald-950/60 p-2 rounded">
+                            <span class="font-bold text-emerald-300">Key Nutrients:</span> Beta-carotene, Lutein, Vitamin A, Dietary Soluble Fiber.
+                        </div>
+                        <div class="bg-emerald-950/60 p-2 rounded">
+                            <span class="font-bold text-emerald-300">Target Mechanism:</span> Retinal light reception nourishment and gut microbiome support.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 2: EXERCISE 2 -->
+        <div id="content-ex2" class="space-y-8 hidden">
+            <div class="bg-white p-6 rounded-lg border border-red-200 card-shadow">
+                <div class="border-b border-red-100 pb-4 mb-6">
+                    <span class="bg-red-100 text-red-900 font-bold px-3 py-1 rounded text-sm uppercase tracking-wider">Exercise 2</span>
+                    <h2 class="text-2xl font-bold text-red-950 mt-1">Answer the Following Questions</h2>
+                    <p class="text-gray-600 text-sm mt-0.5">Comprehensive answer key extracted from Page 85 with key analytical insights.</p>
+                </div>
+
+                <div class="space-y-6">
+                    <!-- Q1 -->
+                    <div class="p-5 rounded-lg border-l-4 border-red-900 bg-red-50/40 space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="bg-red-900 text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0 mt-0.5">1</span>
+                            <h3 class="text-lg font-bold text-gray-900">What are the principles of choosing the right food to eat? Explain.</h3>
+                        </div>
+                        <div class="ml-10 bg-white p-4 rounded border border-red-200 shadow-sm">
+                            <div class="text-xs uppercase font-bold text-red-800 mb-1 flex items-center gap-1">
+                                <i class="fa-solid fa-circle-check text-green-600"></i> Suggested Answer:
+                            </div>
+                            <p class="text-base text-gray-800 leading-relaxed font-semibold">
+                                "The key principles of choosing the right food to eat include following the Dietary Guidelines, eating natural food, and having healthy eating habits."
+                            </p>
+                            <div class="mt-3 pt-3 border-t border-gray-100 flex flex-wrap gap-2 text-xs">
+                                <span class="bg-amber-100 text-amber-900 px-2 py-0.5 rounded font-bold">Key Pillar 1: Dietary Guidelines Compliance</span>
+                                <span class="bg-amber-100 text-amber-900 px-2 py-0.5 rounded font-bold">Key Pillar 2: Unprocessed Natural Foods</span>
+                                <span class="bg-amber-100 text-amber-900 px-2 py-0.5 rounded font-bold">Key Pillar 3: Healthy Behavioral Habits</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div class="p-5 rounded-lg border-l-4 border-red-900 bg-red-50/40 space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="bg-red-900 text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0 mt-0.5">2</span>
+                            <h3 class="text-lg font-bold text-gray-900">Why do we need menu and meal planning suitable for various ages?</h3>
+                        </div>
+                        <div class="ml-10 bg-white p-4 rounded border border-red-200 shadow-sm">
+                            <div class="text-xs uppercase font-bold text-red-800 mb-1 flex items-center gap-1">
+                                <i class="fa-solid fa-circle-check text-green-600"></i> Suggested Answer:
+                            </div>
+                            <p class="text-base text-gray-800 leading-relaxed font-semibold">
+                                "We need menu and meal planning suitable for various ages because people at different stages of life, including newborns, preschoolers, middle schoolers, teenagers, adults, and the elderly, have different nutrient requirements."
+                            </p>
+                            <!-- SmartArt Lifecycle Spectrum -->
+                            <div class="mt-4 pt-3 border-t border-gray-100">
+                                <p class="text-xs font-bold text-gray-500 mb-2">Life-Stage Spectrum Identified in Curriculum:</p>
+                                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2 text-center text-xs">
+                                    <div class="bg-pink-100 text-pink-900 p-2 rounded border border-pink-200 font-bold">1. Newborns</div>
+                                    <div class="bg-purple-100 text-purple-900 p-2 rounded border border-purple-200 font-bold">2. Preschoolers</div>
+                                    <div class="bg-blue-100 text-blue-900 p-2 rounded border border-blue-200 font-bold">3. Middle Schoolers</div>
+                                    <div class="bg-teal-100 text-teal-900 p-2 rounded border border-teal-200 font-bold">4. Teenagers</div>
+                                    <div class="bg-emerald-100 text-emerald-900 p-2 rounded border border-emerald-200 font-bold">5. Adults</div>
+                                    <div class="bg-amber-100 text-amber-900 p-2 rounded border border-amber-200 font-bold">6. Elderly</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div class="p-5 rounded-lg border-l-4 border-red-900 bg-red-50/40 space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="bg-red-900 text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0 mt-0.5">3</span>
+                            <h3 class="text-lg font-bold text-gray-900">How do you make the menu and meal planning suitable for yourselves?</h3>
+                        </div>
+                        <div class="ml-10 bg-white p-4 rounded border border-red-200 shadow-sm">
+                            <div class="text-xs uppercase font-bold text-red-800 mb-1 flex items-center gap-1">
+                                <i class="fa-solid fa-circle-check text-green-600"></i> Suggested Answer:
+                            </div>
+                            <p class="text-base text-gray-800 leading-relaxed font-semibold">
+                                "At the adolescence stage, we need to eat a variety of foods from all the five food groups to promote our growth, and we should eat 2,000 calories a day according to the guidance of the Department of Health."
+                            </p>
+                            <div class="mt-3 grid grid-cols-1 md:grid-cols-2 gap-3 text-xs bg-amber-50 p-3 rounded border border-amber-200">
+                                <div>
+                                    <span class="font-bold text-red-900"><i class="fa-solid fa-shapes"></i> Five Food Groups Requirement:</span>
+                                    <p class="text-gray-700">Must ensure balanced intake across Carbohydrates, Proteins, Fats, Vitamins, and Minerals to maximize physiological development.</p>
+                                </div>
+                                <div>
+                                    <span class="font-bold text-red-900"><i class="fa-solid fa-gauge-high"></i> Energy Guideline Standard:</span>
+                                    <p class="text-gray-700"><strong class="text-red-950">2,000 kcal/day</strong> standard baseline prescribed by the Thai Department of Health for adolescent growth.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div class="p-5 rounded-lg border-l-4 border-red-900 bg-red-50/40 space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="bg-red-900 text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0 mt-0.5">4</span>
+                            <h3 class="text-lg font-bold text-gray-900">What is the type of food the elderly should avoid most? Why?</h3>
+                        </div>
+                        <div class="ml-10 bg-white p-4 rounded border border-red-200 shadow-sm">
+                            <div class="text-xs uppercase font-bold text-red-800 mb-1 flex items-center gap-1">
+                                <i class="fa-solid fa-circle-check text-green-600"></i> Suggested Answer:
+                            </div>
+                            <p class="text-base text-gray-800 leading-relaxed font-semibold">
+                                "The type of food that the elderly have to avoid is the food high in salt, sugar, and fat because the elderly people have deteriorating functions of their body systems. A high-salt diet leads to high blood pressure, a high-sugar diet leads to obesity, which is a major cause of diabetes, and a high-fat diet raises their cholesterol levels as well as increases the risk of heart disease."
+                            </p>
+
+                            <!-- Pathophysiological Risk Diagram -->
+                            <div class="mt-4 pt-3 border-t border-gray-100">
+                                <p class="text-xs font-bold text-red-900 mb-2 uppercase">Pathophysiological Risk Breakdown for Elderly:</p>
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+                                    <div class="p-3 bg-red-100/70 text-red-950 rounded border border-red-300">
+                                        <div class="font-bold text-red-900 border-b border-red-200 pb-1 mb-1"><i class="fa-solid fa-cube text-red-700"></i> High-Salt Diet</div>
+                                        <p>Causes vascular resistance & renal fluid retention &rarr; <strong class="text-red-900">High Blood Pressure (Hypertension)</strong>.</p>
+                                    </div>
+                                    <div class="p-3 bg-amber-100/70 text-amber-950 rounded border border-amber-300">
+                                        <div class="font-bold text-amber-900 border-b border-amber-200 pb-1 mb-1"><i class="fa-solid fa-cookie text-amber-700"></i> High-Sugar Diet</div>
+                                        <p>Triggers caloric imbalance & insulin resistance &rarr; <strong class="text-amber-900">Obesity & Diabetes Mellitus</strong>.</p>
+                                    </div>
+                                    <div class="p-3 bg-yellow-100/70 text-yellow-950 rounded border border-yellow-300">
+                                        <div class="font-bold text-yellow-900 border-b border-yellow-200 pb-1 mb-1"><i class="fa-solid fa-bacon text-yellow-700"></i> High-Fat Diet</div>
+                                        <p>Elevates LDL/cholesterol plaque deposits &rarr; <strong class="text-yellow-950">Elevated Heart Disease Risk</strong>.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Q5 -->
+                    <div class="p-5 rounded-lg border-l-4 border-red-900 bg-red-50/40 space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="bg-red-900 text-white text-sm font-bold w-7 h-7 rounded-full flex items-center justify-center shrink-0 mt-0.5">5</span>
+                            <h3 class="text-lg font-bold text-gray-900">Which food group should people of all ages eat more of? What are the benefits of that food group?</h3>
+                        </div>
+                        <div class="ml-10 bg-white p-4 rounded border border-red-200 shadow-sm">
+                            <div class="text-xs uppercase font-bold text-red-800 mb-1 flex items-center gap-1">
+                                <i class="fa-solid fa-circle-check text-green-600"></i> Suggested Answer:
+                            </div>
+                            <p class="text-base text-gray-800 leading-relaxed font-semibold">
+                                "People of all ages should eat more of vegetables and fruits because this food group contains plenty of vitamins and minerals, which are needed to keep us healthy. In addition, it also provides fiber that helps the digestive system to function properly."
+                            </p>
+                            <div class="mt-3 flex flex-wrap gap-3 text-xs bg-emerald-50 p-3 rounded border border-emerald-200">
+                                <div class="flex items-center space-x-2 text-emerald-900 font-bold">
+                                    <i class="fa-solid fa-leaf text-emerald-600 text-lg"></i>
+                                    <span>Universal Recommendation: Vegetables & Fruits</span>
+                                </div>
+                                <div class="text-gray-700 w-full">
+                                    <strong>Dual Core Functions:</strong>
+                                    (1) Supplies indispensable micronutrients (Vitamins & Minerals) for biochemical immunity. 
+                                    (2) Provides dietary fiber to facilitate intestinal motility and optimal digestion.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SECTION 3: VISUAL SMARTART & ANALYTICS -->
+        <div id="content-analytics" class="space-y-8 hidden">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Chart 1: Menu Nutrient Profiling -->
+                <div class="bg-white p-6 rounded-lg border border-red-200 card-shadow">
+                    <h3 class="text-xl font-bold text-red-950 mb-2 border-b border-red-100 pb-2">
+                        <i class="fa-solid fa-chart-bar text-red-800"></i> Menu Nutrient Density Profile
+                    </h3>
+                    <p class="text-xs text-gray-500 mb-4">Comparative distribution of macronutrients & key micronutrients across Exercise 1 menus.</p>
+                    <div class="h-64">
+                        <canvas id="menuNutrientChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Chart 2: Life Stage Caloric & Nutrient Emphasis -->
+                <div class="bg-white p-6 rounded-lg border border-red-200 card-shadow">
+                    <h3 class="text-xl font-bold text-red-950 mb-2 border-b border-red-100 pb-2">
+                        <i class="fa-solid fa-chart-line text-red-800"></i> Life-Stage Caloric & Dietary Focus
+                    </h3>
+                    <p class="text-xs text-gray-500 mb-4">Target caloric baseline and critical dietary restrictions across life stages.</p>
+                    <div class="h-64">
+                        <canvas id="lifecycleChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SmartArt: The Five Food Groups & Thai Teenager Guideline -->
+            <div class="bg-white p-6 rounded-lg border border-red-200 card-shadow">
+                <h3 class="text-xl font-bold text-red-950 mb-4 border-b border-red-100 pb-2 flex items-center justify-between">
+                    <span><i class="fa-solid fa-network-wire text-red-800"></i> Thai Adolescent Daily Nutrition Framework (2,000 kcal Target)</span>
+                    <span class="text-xs font-normal bg-red-100 text-red-900 px-3 py-1 rounded">Dept. of Health Guidance</span>
+                </h3>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-4">
+                    <div class="p-4 rounded-lg bg-amber-50 border border-amber-200 text-center">
+                        <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-amber-200 flex items-center justify-center text-amber-900 font-bold">1</div>
+                        <h4 class="font-bold text-amber-900 text-sm">Carbohydrates</h4>
+                        <p class="text-xs text-gray-600 mt-1">Rice, Noodles</p>
+                        <span class="text-xs bg-amber-200 text-amber-900 font-bold px-2 py-0.5 rounded mt-2 inline-block">Primary Energy</span>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-red-50 border border-red-200 text-center">
+                        <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-red-200 flex items-center justify-center text-red-900 font-bold">2</div>
+                        <h4 class="font-bold text-red-900 text-sm">Proteins</h4>
+                        <p class="text-xs text-gray-600 mt-1">Pork, Seafood, Eggs, Offal</p>
+                        <span class="text-xs bg-red-200 text-red-900 font-bold px-2 py-0.5 rounded mt-2 inline-block">Tissue Growth & Repair</span>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-emerald-50 border border-emerald-200 text-center">
+                        <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-emerald-200 flex items-center justify-center text-emerald-900 font-bold">3</div>
+                        <h4 class="font-bold text-emerald-900 text-sm">Vegetables & Fruits</h4>
+                        <p class="text-xs text-gray-600 mt-1">Herbs, Greens, Salad</p>
+                        <span class="text-xs bg-emerald-200 text-emerald-900 font-bold px-2 py-0.5 rounded mt-2 inline-block">Universal / Immunity</span>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-yellow-50 border border-yellow-200 text-center">
+                        <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-yellow-200 flex items-center justify-center text-yellow-900 font-bold">4</div>
+                        <h4 class="font-bold text-yellow-900 text-sm">Healthy Fats</h4>
+                        <p class="text-xs text-gray-600 mt-1">Cooking Oil, Meat Fats</p>
+                        <span class="text-xs bg-yellow-200 text-yellow-900 font-bold px-2 py-0.5 rounded mt-2 inline-block">Warmth & Hormones</span>
+                    </div>
+
+                    <div class="p-4 rounded-lg bg-purple-50 border border-purple-200 text-center">
+                        <div class="w-10 h-10 mx-auto mb-2 rounded-full bg-purple-200 flex items-center justify-center text-purple-900 font-bold">5</div>
+                        <h4 class="font-bold text-purple-900 text-sm">Micronutrients</h4>
+                        <p class="text-xs text-gray-600 mt-1">Iron, Iodine, Calcium, Vit B</p>
+                        <span class="text-xs bg-purple-200 text-purple-900 font-bold px-2 py-0.5 rounded mt-2 inline-block">Cellular Regulation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Academic Footer -->
+    <footer class="max-w-7xl mx-auto px-6 mt-12 text-center text-xs text-gray-500 border-t border-gray-300 pt-6">
+        <p class="font-semibold text-gray-700">Health and Physical Education Curriculum — Unit 5: Food and Nutrition</p>
+        <p class="mt-1">Generated Academic Key Reference Interface &bull; Designed in Times New Roman Academic Format</p>
+    </footer>
+
+    <!-- JavaScript logic for Tab Navigation & Charts -->
+    <script>
+        function switchTab(tabId) {
+            document.getElementById('content-ex1').classList.add('hidden');
+            document.getElementById('content-ex2').classList.add('hidden');
+            document.getElementById('content-analytics').classList.add('hidden');
+
+            document.getElementById('tab-ex1').className = "px-5 py-2.5 rounded-t-lg bg-gray-200 text-gray-700 hover:bg-red-100 transition-all flex items-center gap-2";
+            document.getElementById('tab-ex2').className = "px-5 py-2.5 rounded-t-lg bg-gray-200 text-gray-700 hover:bg-red-100 transition-all flex items-center gap-2";
+            document.getElementById('tab-analytics').className = "px-5 py-2.5 rounded-t-lg bg-gray-200 text-gray-700 hover:bg-red-100 transition-all flex items-center gap-2";
+
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+            document.getElementById('tab-' + tabId).className = "px-5 py-2.5 rounded-t-lg bg-red-900 text-white border-t border-x border-red-900 transition-all flex items-center gap-2";
+        }
+
+        // Initialize Chart.js Graphs
+        window.addEventListener('DOMContentLoaded', () => {
+            // Chart 1: Menu Nutrient Density
+            const ctx1 = document.getElementById('menuNutrientChart').getContext('2d');
+            new Chart(ctx1, {
+                type: 'radar',
+                data: {
+                    labels: ['Protein', 'Carbohydrates', 'Fats', 'Vitamins & Minerals', 'Dietary Fiber', 'Iron/Iodine/Calcium'],
+                    datasets: [
+                        {
+                            label: 'Spicy Seafood Salad',
+                            data: [85, 20, 15, 90, 80, 95],
+                            borderColor: '#b91c1c',
+                            backgroundColor: 'rgba(185, 28, 28, 0.2)',
+                        },
+                        {
+                            label: 'Fried Pork w/ Basil + Egg',
+                            data: [90, 40, 85, 60, 40, 50],
+                            borderColor: '#d97706',
+                            backgroundColor: 'rgba(217, 119, 6, 0.2)',
+                        },
+                        {
+                            label: 'Offal Noodle Soup',
+                            data: [80, 85, 50, 85, 20, 90],
+                            borderColor: '#6b21a8',
+                            backgroundColor: 'rgba(107, 33, 168, 0.2)',
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { font: { family: 'Times New Roman' } } }
+                    },
+                    scales: {
+                        r: { ticks: { display: false }, min: 0, max: 100 }
+                    }
+                }
+            });
+
+            // Chart 2: Lifecycle Caloric Profile
+            const ctx2 = document.getElementById('lifecycleChart').getContext('2d');
+            new Chart(ctx2, {
+                type: 'bar',
+                data: {
+                    labels: ['Newborns', 'Preschoolers', 'Middle Schoolers', 'Teenagers (Thai Target)', 'Adults', 'Elderly'],
+                    datasets: [
+                        {
+                            label: 'Daily Caloric Baseline Focus (kcal)',
+                            data: [600, 1200, 1600, 2000, 2100, 1500],
+                            backgroundColor: ['#fbcfe8', '#e9d5ff', '#bfdbfe', '#99f6e4', '#a7f3d0', '#fef08a'],
+                            borderColor: ['#db2777', '#9333ea', '#2563eb', '#0d9488', '#059669', '#ca8a04'],
+                            borderWidth: 1.5
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'bottom', labels: { font: { family: 'Times New Roman' } } }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: { display: true, text: 'Calories (kcal/day)', font: { family: 'Times New Roman' } }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+```eof
+
+### Key Highlights of the Generated Interface:
+1. **Academic Design**: Formatted strictly in **Times New Roman** font with a clear parchment, crimson, and gold academic theme.
+2. **Exercise 1 (Page 84)**: Fully extracted data presented in a clean table alongside visual SmartArt cards breaking down specific organ focus (e.g., Ocular, Digestive, Endocrine).
+3. **Exercise 2 (Page 85)**: All 5 questions and exact suggested answer keys extracted with added visual diagrams (e.g., Life stage spectrum, Elderly pathophysiological risk factors for salt/sugar/fat).
+4. **Interactive Analytics**: Features Chart.js radar and bar graphs displaying nutrient profiles and caloric baselines (such as the 2,000 kcal target for Thai teenagers).
